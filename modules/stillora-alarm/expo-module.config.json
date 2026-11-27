@@ -1,0 +1,12 @@
+{
+  "platforms": [
+    "android"
+  ],
+  "android": {
+    "modules": [
+      "expo.modules.stilloraalarm.StilloraAlarmModule",
+      "expo.modules.stilloraalarm.StilloraAudioModule",
+      "expo.modules.stilloraalarm.StilloraQuietModule"
+    ]
+  }
+}
