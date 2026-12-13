@@ -54,6 +54,9 @@ class AlarmService : Service() {
       return START_NOT_STICKY
     }
     ringingId = id
+    // If the app is already open in the background, let it show over the lock screen before the
+    // full-screen notification brings it forward.
+    LockScreen.showCurrentOverLock()
     ensureChannel()
     val notification = buildNotification(url, title)
     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
